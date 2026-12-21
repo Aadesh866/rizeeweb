@@ -66,23 +66,34 @@ export default function AboutSection() {
           {/* Text Content */}
           <div className="w-full md:w-1/2 about-content max-w-xl">
             <h2 className="font-[family-name:var(--font-inter)] text-4xl md:text-5xl font-semibold mb-8 leading-[1.1] uppercase">
-              ABOUT RIZEEWEB
+              FROM FREELANCE TO STARTUP
             </h2>
             <div className="space-y-6 font-[family-name:var(--font-inter)] text-black/70 text-base md:text-lg leading-relaxed">
               <p>
-                My passion for web development led me to create RIZEEWEB. What started as a solo freelance endeavor has grown into a specialized agency dedicated to helping business owners build premium digital presences that drive real results.
+                What started as a solo freelance passion in 2023 has evolved into something bigger. RIZEEWEB is now a growing startup, expanding our team to deliver premium web solutions at scale while maintaining the craftsmanship and attention to detail that defined our early work.
               </p>
               <p>
-                We don&apos;t just build websites — we build digital assets that position our clients as industry leaders through striking aesthetics, modern design systems, and high-performance architecture.
+                We&apos;re building a company that merges cutting-edge AI development with strategic sales — creating digital assets that don&apos;t just look stunning, but drive measurable business results for ambitious brands and founders.
+              </p>
+              <p className="text-black/90 font-medium">
+                We&apos;re hiring. Join us in building the future of web development.
               </p>
             </div>
             
-            <a
-              href="#contact"
-              className="inline-block border border-black text-black px-8 py-4 mt-10 text-sm font-[family-name:var(--font-inter)] font-medium uppercase tracking-widest hover:bg-black hover:text-white transition-colors"
-            >
-              Let&apos;s Work Together
-            </a>
+            <div className="flex flex-col sm:flex-row gap-4 mt-10">
+              <a
+                href="#contact"
+                className="inline-block border border-black text-black px-8 py-4 text-sm font-[family-name:var(--font-inter)] font-medium uppercase tracking-widest hover:bg-black hover:text-white transition-colors text-center"
+              >
+                Let&apos;s Work Together
+              </a>
+              <a
+                href="/hiring"
+                className="inline-block bg-black text-white px-8 py-4 text-sm font-[family-name:var(--font-inter)] font-medium uppercase tracking-widest hover:bg-[#333] transition-colors text-center"
+              >
+                We&apos;re Hiring
+              </a>
+            </div>
           </div>
         </div>
       </div>

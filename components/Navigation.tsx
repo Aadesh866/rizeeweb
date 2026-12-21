@@ -13,6 +13,7 @@ const navLinks = [
   { href: "#work", label: "Work" },
   { href: "#services", label: "Services" },
   { href: "#pricing", label: "Pricing" },
+  { href: "/hiring", label: "Careers" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -26,6 +27,9 @@ export default function Navigation() {
     setMobileOpen(false);
     if (target === "/") {
       lenis?.scrollTo(0);
+    } else if (target.startsWith("/")) {
+      // It's a route, not an anchor - let it navigate normally
+      window.location.href = target;
     } else {
       lenis?.scrollTo(target);
     }

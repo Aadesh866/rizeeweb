@@ -20,10 +20,10 @@ export default function Footer() {
           <div>
             <Image src="/logo.png" alt="RIZEEWEB" width={180} height={54} className="object-contain mb-6" />
             <p className="text-sm text-[#888] font-[family-name:var(--font-inter)]">
-              Premium Web Development
+              Web Development Startup
             </p>
             <p className="text-sm text-[#444] font-[family-name:var(--font-inter)] mt-1 italic">
-              Custom-coded. Blazing fast.
+              Custom-coded. Blazing fast. AI-powered.
             </p>
           </div>
 
@@ -41,6 +41,9 @@ export default function Footer() {
               </a>
               <a href="#pricing" onClick={(e) => handleScrollTo(e, "#pricing")} className="text-sm font-[family-name:var(--font-inter)] text-[#888] hover:text-white transition-colors">
                 Pricing
+              </a>
+              <a href="/hiring" className="text-sm font-[family-name:var(--font-inter)] text-[#888] hover:text-white transition-colors">
+                Careers
               </a>
               <a href="#contact" onClick={(e) => handleScrollTo(e, "#contact")} className="text-sm font-[family-name:var(--font-inter)] text-[#888] hover:text-white transition-colors">
                 Contact

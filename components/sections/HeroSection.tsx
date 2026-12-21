@@ -104,7 +104,7 @@ export default function HeroSection() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-12 w-full">
           <div className="max-w-4xl relative z-10 w-full md:w-3/5">
             <p className="hero-meta text-sm font-[family-name:var(--font-inter)] font-medium uppercase tracking-[0.3em] text-white/70 mb-6">
-              Premium Web Development
+              Web Development Startup
             </p>
 
             <h1
@@ -120,9 +120,9 @@ export default function HeroSection() {
             </h1>
 
             <p className="hero-subtitle text-base md:text-lg text-white/80 max-w-xl leading-relaxed font-[family-name:var(--font-inter)] mb-10">
-              Custom-coded, blazing-fast websites for architects and modern brands.
-              Built with Next.js for maximum performance — designed to convert
-              visitors into clients.
+              A growing startup building custom-coded, blazing-fast websites for 
+              ambitious brands. Powered by AI development and strategic sales — 
+              designed to convert visitors into clients.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">

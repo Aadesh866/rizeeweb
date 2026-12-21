@@ -15,21 +15,22 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "RIZEEWEB — Premium Web Development",
+  title: "RIZEEWEB — Premium Web Development Startup",
   description:
-    "Custom-coded, blazing-fast websites for architects and modern brands. Built with Next.js for maximum performance.",
+    "A fast-growing web development startup combining AI-powered front-end engineering with strategic sales. Custom-coded websites built with Next.js for maximum performance.",
   keywords: [
-    "website developer",
+    "web development startup",
     "next.js developer",
-    "architect websites",
+    "AI front-end development",
     "premium websites",
     "custom websites",
     "India",
+    "Chennai",
   ],
   openGraph: {
-    title: "RIZEEWEB — Premium Web Development",
+    title: "RIZEEWEB — Premium Web Development Startup",
     description:
-      "Custom-coded websites for architects and modern brands. Fast, responsive, designed to convert.",
+      "A growing startup building custom-coded websites for ambitious brands. Fast, modern, designed to convert.",
     type: "website",
     url: "https://rizeeweb.com",
   },
