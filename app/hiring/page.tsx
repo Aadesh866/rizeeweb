@@ -58,7 +58,7 @@ const positions = [
 ];
 
 export default function HiringPage() {
-  const heroRef = useRef<HTMLElement>(null);
+  const heroRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const [selectedPosition, setSelectedPosition] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
